@@ -1,9 +1,9 @@
 # XPING
-![xping preview](xping.jpg)
+![xping preview](Xping.jpg)
 
 <p align="center">
-  <strong>Cyberpunk Neon Ping Monitor – Overpower Edition</strong><br>
-  <em>"Stay connected. Stay powerful." – Mr.X</em>
+  <strong>Cyberpunk Neon Ping Monitor â€“ Overpower Edition</strong><br>
+  <em>"Stay connected. Stay powerful." â€“ Mr.X</em>
 </p>
 
 ## Introduction
@@ -24,17 +24,17 @@ $ python3 xping.py
 ```
 
 ## Features
-- **5 Ping Modes** – ICMP, TCP, HTTP, HTTPS, DNS.
-- **10 Color Themes** – Cyberpunk, Matrix, Ocean, Sunset, Mono, Neon, Pastel, Fire, Ice, Retro.
-- **Live Graph** – Bar chart with latency colors (green <50ms, yellow <100ms, magenta <200ms, red 200ms or loss).
-- **Comprehensive Statistics** – Last/min/max/average latency, jitter, packet loss, pings count.
-- **Configurable** – Interval, timeout, graph height/width, scale (linear/log), ping limit, loss threshold.
-- **Export Reports** – TXT, CSV, JSON, and attractive HTML matching the active theme.
-- **Animated Loading Screen** – Neon initialization animation before the main menu.
-- **Graceful Exit** – Press Ctrl+C anytime to stop and return to menu or exit with a cool message.
-- **CLI Mode** – Run directly from terminal with arguments.
-- **Termux Optimized** – No root required for TCP/HTTP/HTTPS/DNS modes.
-- **Cyberpunk UI** – Centered banner, full-width separators, and neon colors.
+- **5 Ping Modes** â€“ ICMP, TCP, HTTP, HTTPS, DNS.
+- **10 Color Themes** â€“ Cyberpunk, Matrix, Ocean, Sunset, Mono, Neon, Pastel, Fire, Ice, Retro.
+- **Live Graph** â€“ Bar chart with latency colors (green <50ms, yellow <100ms, magenta <200ms, red 200ms or loss).
+- **Comprehensive Statistics** â€“ Last/min/max/average latency, jitter, packet loss, pings count.
+- **Configurable** â€“ Interval, timeout, graph height/width, scale (linear/log), ping limit, loss threshold.
+- **Export Reports** â€“ TXT, CSV, JSON, and attractive HTML matching the active theme.
+- **Animated Loading Screen** â€“ Neon initialization animation before the main menu.
+- **Graceful Exit** â€“ Press Ctrl+C anytime to stop and return to menu or exit with a cool message.
+- **CLI Mode** â€“ Run directly from terminal with arguments.
+- **Termux Optimized** â€“ No root required for TCP/HTTP/HTTPS/DNS modes.
+- **Cyberpunk UI** â€“ Centered banner, full-width separators, and neon colors.
 
 ## Menu Options
 | #  | Option | Description |
@@ -70,13 +70,13 @@ python3 xping.py example.com --mode https --no-color
 ## Instructions
 1. **Install** the tool using the commands above.
 2. **Run** `python3 xping.py` to enter the interactive menu.
-3. **Set target** – Use option 2 to set the target host/IP, port, and path.
-4. **Choose ping mode** – Use option 8 to select ICMP, TCP, HTTP, HTTPS, or DNS.
-5. **Adjust settings** – Use options 3, 4, 6, and 7 to configure interval, timeout, graph, and limits.
-6. **Select theme** – Use option 9 to apply a color theme.
-7. **Start monitoring** – Use option 1 to begin the live ping monitor.
-8. **Export results** – Use option 5 after a session to export TXT/CSV/JSON/HTML.
-9. **Exit** – Use option 12 or press Ctrl+C anytime.
+3. **Set target** â€“ Use option 2 to set the target host/IP, port, and path.
+4. **Choose ping mode** â€“ Use option 8 to select ICMP, TCP, HTTP, HTTPS, or DNS.
+5. **Adjust settings** â€“ Use options 3, 4, 6, and 7 to configure interval, timeout, graph, and limits.
+6. **Select theme** â€“ Use option 9 to apply a color theme.
+7. **Start monitoring** â€“ Use option 1 to begin the live ping monitor.
+8. **Export results** â€“ Use option 5 after a session to export TXT/CSV/JSON/HTML.
+9. **Exit** â€“ Use option 12 or press Ctrl+C anytime.
 
 ## Observation
 This tool is intended for **educational and network monitoring purposes only**. Use it on systems you own or have permission to test. The author is not responsible for any misuse or damage caused by this tool.
